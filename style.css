@@ -44,5 +44,4 @@ footer img { width: 160px; height: auto; display: block; margin: 0 auto 8px; }
 .get { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; margin: 1.2rem 0; }
 .get a { display: inline-block; background: var(--teal); color: #fff; text-decoration: none; font-weight: 700; padding: 12px 20px; border-radius: 12px; }
 .get a:hover { filter: brightness(1.1); }
-.get span { color: var(--soft); font-size: .9rem; }
 @media (prefers-color-scheme: dark) { .get a { color: #12211f; } }
